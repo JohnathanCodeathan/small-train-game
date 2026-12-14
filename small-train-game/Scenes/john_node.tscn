@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bi7umnk275hyf"]
+
+[ext_resource type="Script" uid="uid://d3l2ra48n42uu" path="res://Scenes/Placement.gd" id="1_pyf0q"]
+[ext_resource type="Script" uid="uid://c63mdgstxhtxc" path="res://Scripts/BigCam.gd" id="2_d7gtd"]
+[ext_resource type="PackedScene" uid="uid://63yju42ccau" path="res://Prefabs/icon.tscn" id="3_qsudt"]
+
+[node name="John Node" type="Node2D" unique_id=2038284313]
+script = ExtResource("1_pyf0q")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1660882983]
+script = ExtResource("2_d7gtd")
+
+[node name="ColorRect" type="ColorRect" parent="Camera2D" unique_id=892566148]
+z_index = 5
+offset_left = 299.0
+offset_top = 177.0
+offset_right = 575.0
+offset_bottom = 322.0
+color = Color(0.5499779, 0.5700727, 0.5692393, 1)
+
+[node name="Icon" parent="." unique_id=1095480124 instance=ExtResource("3_qsudt")]
+position = Vector2(137, 355)
